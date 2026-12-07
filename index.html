@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AUTOSEG · Reels de dezembro para aprovar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--pe:#26444A;--tq:#51A8B1;--mn:#9DD3AF;--bg:#F3F6F5;--card:#fff;--ink:#1d2f33;--mute:#5d7074;--line:#dbe5e3}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+h1,h2{line-height:1.1;margin:0;text-wrap:balance}.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.hero{background:var(--pe);color:#fff;padding:clamp(32px,5vw,64px) 0}.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+.hero img{width:150px}.hero h1{font-size:clamp(30px,4.2vw,48px);font-weight:900;letter-spacing:-.02em}.hero h1 span{color:var(--mn)}
+.hero p{max-width:680px;opacity:.92;margin:14px 0 0}.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stats div{border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 16px}.stats b{display:block;font-size:26px;line-height:1.1;color:var(--mn)}.stats span{font-size:13px;opacity:.85}
+.bar{position:sticky;top:0;z-index:5;background:rgba(243,246,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-top:12px;padding-bottom:12px;font-size:14px}
+.bar input[type=text]{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;width:220px}#cont span{margin-right:14px}#cont b{margin-right:4px;font-size:17px;color:var(--pe)}
+main{padding:30px 0 10px}.post{display:grid;grid-template-columns:92px minmax(0,340px) minmax(0,1fr);gap:clamp(16px,3vw,36px);background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(16px,2.4vw,28px);margin:0 0 26px}
+.post.st-aprovado{border-color:#2f8a5b;box-shadow:0 0 0 1px #2f8a5b}.post.st-ajustar{border-color:#c98a1b;box-shadow:0 0 0 1px #c98a1b}
+.when{text-align:center;color:var(--pe)}.when .dw{display:block;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.08em;color:var(--tq)}.when b{display:block;font-size:56px;font-weight:900;line-height:1}.when span{font-size:13px;color:var(--mute)}
+.vid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#0f1d20;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mute)}.tags .tg{background:var(--pe);color:#fff;border-radius:8px;padding:1px 9px;font-weight:800}
+.info h2{font-size:clamp(24px,2.6vw,32px);font-weight:900;margin:10px 0 8px;color:var(--pe)}.hook{font-style:italic;color:var(--mute);margin:0 0 16px}
+.leg{background:#f1f7f6;border-radius:16px;padding:14px 16px}.lh{display:flex;justify-content:space-between;align-items:center}.leg pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:8px 0 0}
+button{font:inherit;cursor:pointer}.cp{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+.nt{margin-top:14px;border-left:4px solid var(--tq);padding:4px 0 4px 14px;font-size:14.5px}.nt ul{margin:6px 0 0;padding-left:18px}.nt li+li{margin-top:6px}
+.ap{margin-top:18px}.bt{display:flex;gap:10px;flex-wrap:wrap}.bt button{border:2px solid var(--pe);background:#fff;color:var(--pe);border-radius:999px;padding:10px 22px;font-weight:800}
+.ok[aria-pressed=true]{background:#2f8a5b;border-color:#2f8a5b;color:#fff}.aj[aria-pressed=true]{background:#c98a1b;border-color:#c98a1b;color:#fff}
+.ap textarea{display:block;width:100%;min-height:84px;margin-top:10px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px}.ap textarea[hidden]{display:none}.sv{display:block;margin-top:6px;color:var(--mute);font-size:13px}
+.dl{font-size:14px;margin:14px 0 0}.dl a{color:var(--tq);font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 26px;margin:0 0 26px}.box h2{font-size:22px;color:var(--pe);margin-bottom:10px}.box li+li{margin-top:10px}.box li span{color:var(--mute)}
+#txtResp{width:100%;min-height:150px;font:14px/1.5 ui-monospace,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:12px}
+.pri{border:0;background:var(--pe);color:#fff;border-radius:999px;padding:10px 22px;font-weight:800;margin-top:10px}
+footer{color:var(--mute);font-size:13px;padding:10px 0 40px}
+@media (max-width:860px){.post{grid-template-columns:1fr}.when{display:flex;gap:10px;align-items:baseline;text-align:left}.when b{font-size:34px}.vid{max-width:380px}.hero .wrap{grid-template-columns:1fr}.hero img{width:110px}}
+</style></head><body>
+<header class="hero"><div class="wrap"><img src="logo.png" alt="AUTOSEG">
+<div><h1>Reels de dezembro: <span>4 vídeos prontos</span> para aprovar</h1>
+<p>Editados com as gravações de 01/12, na paleta e com a logo do manual de marca: legenda dinâmica, B-roll real da oficina e cartão final com as 3 unidades. Assista, leia a legenda e aprove ou peça ajuste em cada um. As respostas ficam salvas para a NEXA.</p>
+<div class="stats"><div><b>4</b><span>Reels editados</span></div><div><b>08 a 13/12</b><span>datas sugeridas</span></div><div><b>3</b><span>aguardando imagem</span></div></div></div></div></header>
+<div class="bar"><div class="wrap"><label>Seu nome <input type="text" id="nomeCliente" placeholder="para registrar quem aprovou"></label><div id="cont"></div><label><input type="checkbox" id="soPend"> só os sem resposta</label></div></div>
+<main class="wrap">
+<article class="post" id="L1">
+  <div class="when"><span class="dw">Ter</span><b>08</b><span>dez · 18h</span></div>
+  <div class="vid"><video src="videos/L1.mp4" poster="videos/L1.jpg" controls playsinline preload="none"></video></div>
+  <div class="info">
+    <div class="tags"><span class="tg">L1</span><span>Reels · Leandro</span><span>0:57</span></div>
+    <h2>3 cuidados antes de pegar a estrada</h2>
+    <p class="hook">“Três cuidados importantes antes de você pegar a estrada. E o terceiro é o pior deles.”</p>
+    <div class="leg"><div class="lh"><b>Legenda</b><button class="cp" data-t="leg-L1">Copiar</button></div><pre id="leg-L1">Óleo, freios e pneus: 3 cuidados antes de pegar a estrada. E o terceiro é o pior deles.
+
+Esse carro chegou para revisão aqui na oficina com o pneu no limite: sem borracha e já descamando. Não coloque a sua família em risco na rodovia, principalmente com chuva.
+
+Vai viajar nas férias? Passe na AUTOSEG para uma revisão preventiva antes de pegar a estrada.
+
+#autoseg #uberaba #boschcarservice #revisaopreventiva #viagemsegura</pre></div>
+    <div class="nt"><b>Para conferir</b><ul><li>No plano, este vídeo estava em 05/12, data que já passou. Sugerimos terça, 08/12; se preferir, ele pode trocar de lugar com outro.</li><li>Entra na tela o selo “limite legal: 1,6 mm”, que é a profundidade mínima do sulco permitida pelo CONTRAN. O Leandro não fala esse número no vídeo. Confirme se pode ficar.</li><li>Pelo roteiro aprovado, a lista era calibragem e estepe, nível do óleo e bateria. Na gravação, o Leandro falou óleo, freios e pneus, e o vídeo segue o que ele disse.</li></ul></div>
+    <div class="ap" data-id="L1"><div class="bt"><button class="ok" aria-pressed="false">Aprovar</button><button class="aj" aria-pressed="false">Pedir ajuste</button></div>
+      <textarea hidden placeholder="O que ajustar? (ex.: trocar a frase do minuto 0:12)"></textarea><small class="sv"></small></div>
+    <p class="dl"><a href="videos/L1.mp4" download>Baixar o vídeo</a></p>
+  </div>
+</article><article class="post" id="N1">
+  <div class="when"><span class="dw">Qua</span><b>09</b><span>dez · 18h</span></div>
+  <div class="vid"><video src="videos/N1.mp4" poster="videos/N1.jpg" controls playsinline preload="none"></video></div>
+  <div class="info">
+    <div class="tags"><span class="tg">N1</span><span>Reels · procedimento</span><span>0:39</span></div>
+    <h2>Troca de óleo no cronômetro</h2>
+    <p class="hook">“Cronometra aí: quanto tempo leva pra fazer uma troca de óleo de verdade, tempo real?”</p>
+    <div class="leg"><div class="lh"><b>Legenda</b><button class="cp" data-t="leg-N1">Copiar</button></div><pre id="leg-N1">Troca de óleo e filtro sem perder a manhã. Cronometramos uma do começo ao fim aqui na AUTOSEG EXPRESS: do carro subindo no elevador ao óleo novo no motor.
+
+Valorize o seu tempo. Agende a sua troca pelo WhatsApp.
+
+#autoseg #autosegexpress #uberaba #trocadeoleo #boschcarservice</pre></div>
+    <div class="nt"><b>Para conferir</b><ul><li>O cronômetro chega a 14:06. Esse tempo vem dos horários em que os clipes foram gravados em 01/12: o carro entrou no elevador às 11:04 e o último litro de óleo entrou às 11:18. Confirme com o Leandro se esse é o tempo real de uma troca no Express.</li><li>Aparecem na imagem o filtro MAHLE e o óleo Total Quartz que foram usados no serviço.</li><li>Na hora de montar o filtro novo aparece o rosto de um mecânico da equipe. Confirme se ele continua no time.</li></ul></div>
+    <div class="ap" data-id="N1"><div class="bt"><button class="ok" aria-pressed="false">Aprovar</button><button class="aj" aria-pressed="false">Pedir ajuste</button></div>
+      <textarea hidden placeholder="O que ajustar? (ex.: trocar a frase do minuto 0:12)"></textarea><small class="sv"></small></div>
+    <p class="dl"><a href="videos/N1.mp4" download>Baixar o vídeo</a></p>
+  </div>
+</article><article class="post" id="N3">
+  <div class="when"><span class="dw">Sáb</span><b>12</b><span>dez · 10h</span></div>
+  <div class="vid"><video src="videos/N3.mp4" poster="videos/N3.jpg" controls playsinline preload="none"></video></div>
+  <div class="info">
+    <div class="tags"><span class="tg">N3</span><span>Reels · procedimento</span><span>0:43</span></div>
+    <h2>Bateria: 5 minutos antes da viagem</h2>
+    <p class="hook">“5 minutos podem separar você de uma viagem tranquila de uma enorme dor de cabeça.”</p>
+    <div class="leg"><div class="lh"><b>Legenda</b><button class="cp" data-t="leg-N3">Copiar</button></div><pre id="leg-N3">Vai viajar no fim do ano? Em até 5 minutos, e sem custo, a AUTOSEG testa a sua bateria e mostra na hora se ela aguenta a estrada.
+
+Evite a dor de cabeça no posto ou no restaurante. Chame no WhatsApp.
+
+#autoseg #uberaba #bateria #boschcarservice #viagemsegura</pre></div>
+    <div class="nt"><b>Para conferir</b><ul><li>O roteiro pedia o teste num carro real, com o aparelho em close, mas essa cena não foi gravada. No lugar dela, entrou uma animação da bateria descarregando enquanto o Leandro conta a história do posto.</li><li>O Leandro promete o teste “sem custo, em até 5 minutos”. Confirme se a oferta vale nas 3 unidades.</li></ul></div>
+    <div class="ap" data-id="N3"><div class="bt"><button class="ok" aria-pressed="false">Aprovar</button><button class="aj" aria-pressed="false">Pedir ajuste</button></div>
+      <textarea hidden placeholder="O que ajustar? (ex.: trocar a frase do minuto 0:12)"></textarea><small class="sv"></small></div>
+    <p class="dl"><a href="videos/N3.mp4" download>Baixar o vídeo</a></p>
+  </div>
+</article><article class="post" id="N4">
+  <div class="when"><span class="dw">Dom</span><b>13</b><span>dez · 10h</span></div>
+  <div class="vid"><video src="videos/N4.mp4" poster="videos/N4.jpg" controls playsinline preload="none"></video></div>
+  <div class="info">
+    <div class="tags"><span class="tg">N4</span><span>Reels · leva e traz</span><span>0:30</span></div>
+    <h2>Sem tempo? A gente busca</h2>
+    <p class="hook">“Você é médico, advogado, dentista, profissional liberal e não tem tempo para fazer a manutenção do seu veículo?”</p>
+    <div class="leg"><div class="lh"><b>Legenda</b><button class="cp" data-t="leg-N4">Copiar</button></div><pre id="leg-N4">Plantão, consultório, reunião atrás de reunião. A AUTOSEG busca o seu carro, passa o orçamento, faz o que precisa e devolve prontinho para rodar.
+
+Quer viver essa experiência? Mande BUSCAR no WhatsApp e escolha o horário.
+
+#autoseg #uberaba #levaetraz #boschcarservice</pre></div>
+    <div class="nt"><b>Para conferir</b><ul><li>Não há gravação do carro sendo buscado nem entregue, então as etapas aparecem numa trilha animada: busca, orçamento, manutenção e entrega.</li><li>Confirme em quais cidades e unidades o leva e traz atende.</li></ul></div>
+    <div class="ap" data-id="N4"><div class="bt"><button class="ok" aria-pressed="false">Aprovar</button><button class="aj" aria-pressed="false">Pedir ajuste</button></div>
+      <textarea hidden placeholder="O que ajustar? (ex.: trocar a frase do minuto 0:12)"></textarea><small class="sv"></small></div>
+    <p class="dl"><a href="videos/N4.mp4" download>Baixar o vídeo</a></p>
+  </div>
+</article>
+<section class="box"><h2>Aguardando a sua imagem</h2><ul><li><b>I2 · Filme de Natal</b> <span>(15/12)</span><br>Narração do Leandro já decupada (o melhor take começa em 50 s). Aguardando a imagem que você vai mandar.</li><li><b>Equipe · Agradecimento ao time</b> <span>(—)</span><br>Fala do Leandro para os colaboradores já transcrita. Aguardando a imagem.</li><li><b>I3 · Ano Novo · olhar pelo retrovisor</b> <span>(31/12)</span><br>Fala completa já transcrita. Aguardando a imagem.</li></ul></section>
+<section class="box"><h2>Resumo das respostas</h2><p style="margin:0 0 10px;color:var(--mute)">Se preferir, copie o resumo e mande no WhatsApp da NEXA.</p><textarea id="txtResp" readonly></textarea><button class="pri" id="btnResp">Copiar resumo</button></section>
+</main>
+<footer class="wrap">NEXA Co. · AUTOSEG · dezembro de 2026. Os horários de postagem são sugestões e podem ser ajustados.</footer>
+<script>
+const M={"aprov": {"pagina": "autoseg-reels-dez-2026", "sb": "https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes", "key": "sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7"}, "itens": [{"id": "L1", "t": "3 cuidados antes de pegar a estrada", "d": "08/12"}, {"id": "N1", "t": "Troca de óleo no cronômetro", "d": "09/12"}, {"id": "N3", "t": "Bateria: 5 minutos antes da viagem", "d": "12/12"}, {"id": "N4", "t": "Sem tempo? A gente busca", "d": "13/12"}]};const $=id=>document.getElementById(id);
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t=$(b.dataset.t).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiada'}catch(_){b.textContent='Selecione e copie'}setTimeout(()=>b.textContent='Copiar',1500)}));
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
+const A=M.aprov,H={apikey:A.key,'Content-Type':'application/json'},LS='aprov-'+A.pagina,itens=M.itens;
+let est={};try{est=JSON.parse(localStorage.getItem(LS)||'{}')}catch(_){}
+const quem={},tm={};let digit=false;
+const nome=()=>{try{return localStorage.getItem(LS+'-nome')||''}catch(_){return ''}};
+const quando=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(_){return ''}};
+const rot=v=>v&&(v.status||v.nota)?'Salvo'+(v.nome?' por '+v.nome:'')+' · '+quando(v.atualizado):'';
+const box=id=>document.querySelector(`.ap[data-id="${id}"]`);
+const pinta=id=>{const b=box(id);if(!b)return;const s=(est[id]||{}).status||'';b.querySelector('.ok').setAttribute('aria-pressed',s==='aprovado');b.querySelector('.aj').setAttribute('aria-pressed',s==='ajustar');const c=b.closest('.post');c.classList.toggle('st-aprovado',s==='aprovado');c.classList.toggle('st-ajustar',s==='ajustar');const ta=b.querySelector('textarea');ta.hidden=s!=='ajustar';if(document.activeElement!==ta)ta.value=(est[id]||{}).nota||''};
+const sv=(id,t)=>{const b=box(id);if(b)b.querySelector('.sv').textContent=t};
+const resumo=()=>{let ok=0,aj=0;itens.forEach(i=>{const s=(est[i.id]||{}).status;if(s==='aprovado')ok++;else if(s==='ajustar')aj++});
+ $('cont').innerHTML=[[itens.length,'vídeos'],[ok,'aprovados'],[aj,'para ajustar'],[itens.length-ok-aj,'sem resposta']].map(([n,l])=>`<span><b>${n}</b>${l}</span>`).join('');
+ const ap=itens.filter(i=>(est[i.id]||{}).status==='aprovado'),aj2=itens.filter(i=>(est[i.id]||{}).status==='ajustar'),pe=itens.filter(i=>!(est[i.id]||{}).status);
+ const L=['AUTOSEG · aprovação dos Reels de dezembro','','APROVADOS ('+ap.length+'): '+(ap.map(i=>i.id).join(', ')||'nenhum'),'','AJUSTES ('+aj2.length+'):'];
+ aj2.forEach(i=>L.push('• '+i.d+' '+i.id+' · '+i.t+': '+(((est[i.id]||{}).nota||'').trim()||'sem detalhe')));if(pe.length)L.push('','SEM RESPOSTA ('+pe.length+'): '+pe.map(i=>i.id).join(', '));$('txtResp').value=L.join('\n');
+ const so=$('soPend').checked;document.querySelectorAll('.post').forEach(p=>{p.hidden=so&&!!(est[p.id]||{}).status})};
+const salva=id=>{try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo();clearTimeout(tm[id]);sv(id,'Salvando…');
+ tm[id]=setTimeout(async()=>{const st=est[id]||{};try{const r=await fetch(A.sb+'?on_conflict=pagina,post_id',{method:'POST',headers:Object.assign({},H,{Prefer:'resolution=merge-duplicates,return=representation'}),body:JSON.stringify({pagina:A.pagina,post_id:id,status:st.status||'',nota:st.nota||'',nome:nome()})});if(!r.ok)throw 0;const j=await r.json();if(j[0])quem[id]=j[0];sv(id,'Salvo ✓ '+(quem[id]?quando(quem[id].atualizado):''))}catch(_){sv(id,'Não salvou: verifique a internet e toque de novo')}delete tm[id]},700)};
+const carrega=async()=>{try{const r=await fetch(A.sb+'?pagina=eq.'+encodeURIComponent(A.pagina)+'&select=post_id,status,nota,nome,atualizado',{headers:H,cache:'no-store'});if(!r.ok)return;const rows=await r.json();
+ rows.forEach(v=>{quem[v.post_id]=v;if(tm[v.post_id])return;const e=est[v.post_id]||{};if((v.status||'')!==(e.status||'')||(v.nota||'')!==(e.nota||'')){if(digit&&box(v.post_id)&&box(v.post_id).contains(document.activeElement))return;est[v.post_id]={status:v.status||'',nota:v.nota||''};pinta(v.post_id)}sv(v.post_id,rot(v))});
+ try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo()}catch(_){}};
+document.querySelectorAll('.ap').forEach(b=>{const id=b.dataset.id,ta=b.querySelector('textarea');
+ const marca=s=>{const a=(est[id]||{}).status;est[id]=Object.assign({},est[id],{status:a===s?'':s});pinta(id);salva(id);if(est[id].status==='ajustar')ta.focus()};
+ b.querySelector('.ok').addEventListener('click',()=>marca('aprovado'));b.querySelector('.aj').addEventListener('click',()=>marca('ajustar'));
+ ta.addEventListener('focus',()=>digit=true);ta.addEventListener('blur',()=>digit=false);ta.addEventListener('input',()=>{est[id]=Object.assign({},est[id],{nota:ta.value});salva(id)});pinta(id)});
+const inN=$('nomeCliente');inN.value=nome();inN.addEventListener('input',()=>{try{localStorage.setItem(LS+'-nome',inN.value.trim())}catch(_){}});
+$('soPend').addEventListener('change',resumo);
+$('btnResp').addEventListener('click',async()=>{const t=$('txtResp');try{await navigator.clipboard.writeText(t.value);$('btnResp').textContent='Copiado'}catch(_){t.focus();t.select();$('btnResp').textContent='Selecione e copie'}setTimeout(()=>$('btnResp').textContent='Copiar resumo',1600)});
+resumo();carrega();setInterval(carrega,10000);
+</script></body></html>
